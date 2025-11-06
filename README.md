@@ -1,86 +1,103 @@
-# 👋 Hi, I'm Nishant Yadav
+<!-- Artistic Developer Profile: Nishant Yadav -->
 
-🎓 **B.Tech in Electronics and Communication Engineering**  
-📍 National Institute of Technology, Delhi | _Expected Graduation: 2027_
+<h1 align="center">✨ Nishant Yadav</h1>
+<h3 align="center">Full-Stack Developer • AI Researcher • Storyteller in Code</h3>
 
----
-
-## 🚀 About Me  
-I'm a **Full-Stack Developer** and **AI Research Enthusiast** passionate about building impactful solutions that bridge technology, innovation, and data. I love experimenting with modern web technologies, deep learning architectures, and intelligent automation systems.
-
-💡 Areas I’m passionate about:
-- Web & App Development (MERN, FastAPI, Next.js)
-- Deep Learning & Multi-Omics Data Analysis  
-- AI-driven Automation and Decision Systems  
-- Real-time, Scalable, and Cloud-Integrated Platforms  
+<p align="center">
+  <img src="https://github.com/NishantDX.png" width="120" style="border-radius:50%" alt="Nishant's avatar" />
+</p>
 
 ---
 
-## 🧠 Professional Experience  
+> _“Between logic and imagination lies creation — and I love living there.”_
 
-### 🔬 ML Research Intern — *Punjab Engineering College, Chandigarh*
-- Built a **deep learning pipeline** using PyTorch for multi-omics cancer subtype discovery.  
-- Designed **GAN-based imputers**, transformer fusion modules, and clustering mechanisms (KMeans/GMM).  
-- Validated survival analysis robustness with **log-rank score = 10.05**, confirming clinical significance.
+Hey, I’m **Nishant** — a curious soul who builds systems that **think, learn, and adapt**.  
+I merge **AI research**, **web engineering**, and **human-centric design** into elegant digital experiences.  
 
----
-
-## 💻 Projects  
-
-### 🏋️‍♂️ [Rep-Sync](https://rep-sync.vercel.app/)
-**Tech Stack:** Python, FastAPI, Streamlit, LangChain, FAISS, Gemini  
-- Full-stack **fitness tracking app** with real-time logging visualization using Chart.js and MongoDB.  
-- Integrated **Gemini API** for personalized workout insights and user engagement.  
-- Delivered sub-100ms real-time updates with robust backend APIs.
+From crafting real-time full-stack apps to decoding the language of genes using GANs —  
+my work lives where **art meets algorithms**.
 
 ---
 
-### 🍽️ [Smart-Mess](https://mess-website-nitd.vercel.app/)
-**Tech Stack:** React, Node.js, Express, Redis, PostgreSQL, Docker, Zustand  
-- Designed an **AI-powered demand prediction model** reducing food wastage by 20%.  
-- Implemented **role-based dashboards** for admins/students with Firebase Auth + JWT.  
-- Optimized performance using Redis caching and modular APIs.
+## 🌌 My Universe of Work
+
+#### 🧬 **ML Research Intern @ Punjab Engineering College**
+> Designing deep learning pipelines that read molecular stories hidden in data.  
+> _PyTorch • GANs • Transformer Fusion • Multi-Omics Subtype Discovery_  
+`log-rank score: 10.05 — science meets significance.`  
 
 ---
 
-### 🧠 [AtlasIQ](https://github.com/NishantDX/AtlasIQ)
-**Tech Stack:** Python, Scikit-Learn, NLP, Streamlit  
-- Developed an **AI tactical mapping system** using ViT encoders, metadata fusion, and PPO agents.  
-- Built a **Threat Objective Manager** for defense simulations with real Chandigarh map demos.  
-- Implemented custom PPO with entropy regularization and reward shaping.
+### 🛠️ **Rep-Sync** → [Live Demo](https://rep-sync.vercel.app/)
+> _"A mirror between mind, muscle, and machine."_  
+An AI-infused fitness platform built with **FastAPI + Gemini API**, logging workouts in real-time.  
+> ✨ Chart-driven visuals • 5000+ entries handled • <100ms update speed  
 
 ---
 
-## 🏆 Achievements  
-- 🎯 **Smart India Hackathon 2023 – College Finalist**  
-- 🧘‍♂️ Member, **Yoga Club**, NIT Delhi  
-- 🤝 Member, **National Service Scheme (NSS)**  
+### 🍱 **Smart-Mess** → [Live Demo](https://mess-website-nitd.vercel.app/)
+> _"Where data saves dinner."_  
+Predicts daily meal demand using a self-trained model — because food deserves foresight.  
+> 🧩 React • Redis • PostgreSQL • Docker • Firebase Auth  
 
 ---
 
-## 🎓 Certifications  
-- Web Development Bootcamp — *Udemy*  
+### 🧠 **AtlasIQ** → [GitHub](https://github.com/NishantDX/AtlasIQ)
+> _"Maps that think. Agents that learn."_  
+Built a tactical AI planner that fuses map vision + NLP + reinforcement learning.  
+> 🎯 PPO agents • ViT encoders • Real-world defense scenarios  
 
 ---
 
-## 🧩 Skills  
+## 🎭 Side Quests
 
-**Languages:** Python, C++, Java, JavaScript, TypeScript, C  
-**Frameworks:** React.js, Next.js, Node.js, Express, PyTorch, Scikit-learn, Streamlit  
-**Databases:** MySQL, MongoDB  
-**Tools & Platforms:** Git, GitHub, Docker, Firebase, REST APIs, WebSockets, Vercel  
-**Core Areas:** DSA, OOP, Full-Stack Dev, Machine Learning  
-**Soft Skills:** Problem Solving, Collaboration, Communication, Adaptability  
+- 🌱 **Smart India Hackathon 2023 — Finalist**  
+- 🧘‍♂️ **Yoga Club & NSS Member**, NIT Delhi  
+- 🌌 Exploring **GAN-based data restoration** and **AI-driven governance tech**  
 
 ---
 
-## 📫 Connect With Me  
-
-- ✉️ **Email:** [nishanty693@gmail.com](mailto:nishanty693@gmail.com)  
-- 💼 **LinkedIn:** [linkedin.com/in/nishant-yadav-dev](https://linkedin.com/in/nishant-yadav-dev)  
-- 💻 **GitHub:** [github.com/NishantDX](https://github.com/NishantDX)
+## 🧩 The Toolbox
+Frontend → React | Next.js | Zustand | Tailwind
+Backend → Node.js | Express | FastAPI
+ML/AI → PyTorch | Scikit-Learn | LangChain
+Database → MongoDB | PostgreSQL | Redis
+DevOps → Docker | Firebase | Vercel
+Languages → Python | C++ | JavaScript | TypeScript | C
 
 ---
 
-⭐ _"Code. Learn. Iterate. Impact."_  
+## 💫 The Philosophy
 
+> “Every system is a story.  
+> I build them to **speak**, **learn**, and **evolve** —  
+> because good code should feel alive.”
+
+---
+
+## 🧭 Let’s Connect
+
+<p align="center">
+  <a href="mailto:nishanty693@gmail.com"><img src="https://img.shields.io/badge/Email-%23EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/nishant-yadav-dev"><img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/NishantDX"><img src="https://img.shields.io/badge/GitHub-%23181717.svg?&style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+---
+
+## 🌠 My GitHub Sky
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=NishantDX&show_icons=true&theme=radical" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishantDX&layout=compact&theme=radical" height="180"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=NishantDX&theme=radical" />
+</p>
+
+---
+
+<p align="center">⭐ “Code with soul. Research with curiosity. Build with purpose.” ⭐</p>
+
+```
